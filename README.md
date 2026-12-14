@@ -1,8 +1,10 @@
 ### Hi there 👋
 
-I'm a full-stack developer and architect operating from Karlshamn, Sweden 🇸🇪. A Coffe lover ☕️ that gets excited 😃 when I get the opportunity to learn 📚 and test out new tech 👨🏼‍🔬. 
+I'm an AI and Solution Architect (and full-stack developer at heart) operating from Karlshamn, Sweden 🇸🇪. A Coffe lover ☕️ that gets excited 😃 when I get the opportunity to learn 📚 and test out new tech 👨🏼‍🔬. 
 
-- 🏢 I'm currently working at Fortnox
+- 🏢 Starting as AI and Solution Architect at Kubicom
+- 🤖 Exploring practical AI: agents, LLM-powered tooling and the architecture around them
+- 🕰️ Previously at Fortnox
 - 🌱 Currently learning all I can about Open Source
 - 👾 Roguelike project in the plans
 
@@ -31,7 +33,7 @@ Then there is all the tech that I have dabbled with or worked with in the past. 
 [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@jokaro)
 
 <!--
-**jokaro/jokaro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**NilCor3/NilCor3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 https://github.com/Ileriayo/markdown-badges
 
