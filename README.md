@@ -19,5 +19,5 @@ Solution Architecture · Distributed and event-driven systems (Kafka) · Google 
 
 ### Find me
 
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://large-type.com/#jokaro%230978)
+[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://large-type.com/#nilcor3)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joakimk/)
