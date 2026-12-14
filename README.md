@@ -2,7 +2,7 @@
 
 I'm a pragmatic Solution Architect and Senior Technical Leader with 20+ years of hands-on experience, based in Karlshamn, Sweden 🇸🇪. I believe the best solutions are rarely the most complex ones: clean domain boundaries, reliable API contracts and no unnecessary operational overhead. A coffee lover ☕️ that gets excited 😃 when I get to learn 📚 and test out new tech 👨🏼‍🔬.
 
-- 🤖 Exploring AI-assisted workflows and the architecture around them
+- 🔧 Currently building a tool suite around AI-assisted coding and devcontainers
 - 🌱 Currently learning all I can about Open Source
 
 ### 🧭 Core areas
