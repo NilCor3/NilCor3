@@ -1,18 +1,20 @@
 ### Hi there 👋
 
-I'm an AI and Solution Architect (and full-stack developer at heart) operating from Karlshamn, Sweden 🇸🇪. A Coffe lover ☕️ that gets excited 😃 when I get the opportunity to learn 📚 and test out new tech 👨🏼‍🔬. 
+I'm a pragmatic Solution Architect and Senior Technical Leader with 20+ years of hands-on experience, based in Karlshamn, Sweden 🇸🇪. I believe the best solutions are rarely the most complex ones: clean domain boundaries, reliable API contracts and no unnecessary operational overhead. A coffee lover ☕️ that gets excited 😃 when I get to learn 📚 and test out new tech 👨🏼‍🔬.
 
 - 🏢 Starting as AI and Solution Architect at Kubicom
-- 🤖 Exploring practical AI: agents, LLM-powered tooling and the architecture around them
+- 🤖 Exploring AI-assisted workflows and the architecture around them
 - 🕰️ Previously at Fortnox
 - 🌱 Currently learning all I can about Open Source
 - 👾 Roguelike project in the plans
 
+### 🧭 Core areas
+
+Solution Architecture · Distributed and event-driven systems (Kafka) · Google Cloud Platform · Go · Java (Spring Boot, Project Reactor) · PostgreSQL · React/TypeScript · CI/CD · AI-assisted workflows (Claude Code)
+
 ### 🛠️ Top of my Toolbox
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
